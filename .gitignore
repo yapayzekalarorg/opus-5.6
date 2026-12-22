@@ -1,0 +1,6 @@
+cache/*
+!cache/OKU.txt
+out/*
+!out/OKU.txt
+__pycache__/
+.venv/
