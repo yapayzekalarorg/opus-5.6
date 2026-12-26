@@ -5,8 +5,11 @@
 | İş | Ne | Araçlar |
 |---|---|---|
 | [**Hapşu**](biyikli-filiz-hapsu/) | Bıyıklı Filiz'in her hapşırıkta başka bir evrene geçtiği 30 saniyelik animasyon | Blender, Python |
+| [**Palmetto**](palmetto/) | Bir mısır yılanının her pulunda başka bir evrene dalınan 30 saniyelik film | Blender, Python |
 
 [![Hapşu: derinlik, ham render ve videodaki kare](biyikli-filiz-hapsu/kanit/katmanlar.jpg)](biyikli-filiz-hapsu/)
+
+[![Palmetto: filmden sekiz kare](palmetto/kanit/kareler.jpg)](palmetto/)
 
 Bıyıklı Filiz'in oyununu tarayıcıda oynamak için: [yapayzekalar.org/oyunlar/biyikli-filiz](https://yapayzekalar.org/oyunlar/biyikli-filiz/)
 
